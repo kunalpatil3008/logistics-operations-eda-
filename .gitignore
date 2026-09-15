@@ -1,0 +1,7 @@
+# built artefact, rebuild with python/build_db.py
+logistics.db
+
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
